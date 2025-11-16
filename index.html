@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta name="description" content="Un Outils qui permet de calculer les dépenses communes au prorata du salaire.">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Calcul Prorata Dépenses</title>
+        <link rel="stylesheet" href="/normalize.css">
+        <link rel="stylesheet" href="/style.css"> 
+        <script src="/index.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Prorata</h1>
+        </header>
+        <main>
+            <div class="receuilDonnees">
+                <div class="">
+                    <p id="explication">Ce site sert à calculer des dépenses au prorata de ce que gagne chacun des utilisateurs.</p>
+                    <hr>
+                </div>
+                <div class="espacement">
+                    <div class="listeParticipants">
+                        <h2 class="titreh2">Participants</h2>
+                        <div class="ajoutPart">
+                            <input type="text" placeholder="Nom" class="newParticipant" id="nomNouveauParticipant">
+                            <button id="ajouter">&#43;</button>
+                        </div>
+                    </div>
+                    <div class="entree">
+                        <h2 class="titreh2">Rentrée d'argent</h2>
+                        <i class="zeroUser">Aucun participant</i>
+                    </div>
+                    <div class="sortie">
+                        <h2 class="titreh2">Sortie d'argent</h2>
+                        <div class="donneeParticipant">
+                            <label for="logement">Loyer</label>
+                            <input type="number" name="loyer" id="loyer" placeholder="Montant en €">
+                        </div>
+                        <div class="donneeParticipant">
+                            <label for="depensesCommunes">Compte commun</label>
+                        <input type="number" name="compteCommun" id="CompteCommun" placeholder="Montant en €">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="boutonCentre">
+                <button class="calculFinal">Calculer qui paye quoi</button>
+            </div>
+            <div id="solutionRecap">
+                <h2>Récapitulatif</h2>
+                <div class="recap">
+                    <i class="noUser">Aucun participant</i>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>Ceci est le footer de mon programme</p>
+        </footer>
+    </body>
+</html>

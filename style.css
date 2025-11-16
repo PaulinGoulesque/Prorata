@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --white: #FFFFFF;
+    --black: #0f0f0f;
+    box-sizing: border-box;
+}
+
+* {
+    box-sizing: inherit;
+    font-family: Inter;
+}
+
+header {
+    background-color: #1B94AC;
+    height: 80px;
+    align-content: center;
+}
+
+hr {
+    width: 200px;
+}
+
+main {
+    padding: 0px 20px;
+    min-height: 79vh;
+}
+
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+}
+
+#explication {
+    text-align: center;
+    font-size: 15px;
+}
+
+.receuilDonnees h2 {
+    color: #1B94AC;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.ajoutPart {
+    display: grid;
+    grid-template-columns: 1fr 40px;
+    gap: 10px;
+}
+
+.newParticipant {
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F2F2F2;
+    padding: 0px 0px 0px 12px;
+}
+
+.participants {
+    background-color: #D9D9D9;
+    height: 40px;
+    align-content: center;
+    padding: 0px 0px 0px 12px;
+    border-radius: 10px;
+}
+
+.espacement p {
+    margin-bottom: 0px;
+}
+
+#ajouter {
+    border: none;
+    border-radius: 6px;
+    height: 40px;
+}
+
+.entree, .sortie {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.espacement {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 10px;
+}
+.donneeParticipant {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 16px;
+}
+
+.salaireX {
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F2F2F2;
+    padding: 0px 0px 0px 12px;
+}
+
+#loyer {
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F2F2F2;
+    padding: 0px 0px 0px 12px;
+}
+
+#CompteCommun {
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F2F2F2;
+    padding: 0px 0px 0px 12px;
+}
+
+.calculFinal {
+    width: 100%;
+    background-color: #1B94AC;
+    color: #FFFFFF;
+    border: none;
+    height: 50px;
+    border-radius: 10px;
+    margin: 20px 0px;
+    cursor: pointer;
+}
+
+.titreh2 {
+    padding-bottom: 15px;
+}
+
+#solutionRecap {
+    text-align: center;
+    background-color: #D9D9D9;
+    border: none;
+    border-radius: 10px;
+    padding-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+h2 {
+    margin: 0px;
+}
+
+.recap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+
+footer {
+    background-color: #1B94AC;
+    text-align: center;
+    padding: 1px;
+    font-size: 12px;
+    color: #FFFFFF;
+    margin-top: 15px;
+}
+
+@media screen and (min-width: 768px) {
+    
+    h1 {
+      text-align: left;
+      padding-left: 60px;
+    }
+
+    main {
+    padding: 0px 60px;
+    }
+
+    .espacement {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 100px;
+    }
+
+    #boutonCentre {
+        width: 100%;
+        text-align: center;
+    }
+
+    .calculFinal {
+        width: 300px;
+    }
+
+    .recap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-bottom: 20px;
+}
+}
